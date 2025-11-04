@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Admin - Kelurahan Sendangan Tengah</title>
+    <link rel="stylesheet" href="../css/dashboard.css" />
+  </head>
+  <body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2>Kelurahan Admin</h2>
+      <a href="#" class="active">🏠 Dashboard</a>
+      <a href="#">👤 Profil Kelurahan</a>
+      <a href="#">🧭 Struktur Pemerintahan</a>
+      <a href="#">📰 Berita</a>
+      <a href="#">⚙️ Pengaturan</a>
+      <a href="#">🚪 Logout</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <div class="topbar">
+        <h1>Dashboard Admin Kelurahan Sendangan Tengah</h1>
+        <p>Halo, Admin!</p>
+      </div>
+
+      <div class="content">
+        <!-- Profil Kelurahan -->
+        <div class="card">
+          <h2>Profil Kelurahan</h2>
+          <label>Nama Lurah</label>
+          <input type="text" placeholder="Nama Lurah" />
+
+          <label>Nama Sekretaris Lurah</label>
+          <input type="text" placeholder="Nama Seklur" />
+
+          <label>Visi</label>
+          <textarea rows="2" placeholder="Visi kelurahan"></textarea>
+
+          <label>Misi</label>
+          <textarea rows="3" placeholder="Misi kelurahan"></textarea>
+
+          <button>Simpan Perubahan</button>
+        </div>
+
+        <!-- Struktur Pemerintahan -->
+        <div class="card">
+          <h2>Struktur Pemerintahan</h2>
+          <label>Unggah Foto Struktur Baru</label>
+          <input type="file" />
+          <button>Perbarui Struktur</button>
+        </div>
+
+        <!-- Berita -->
+        <div class="card">
+          <h2>Tambah Berita</h2>
+          <label>Judul Berita</label>
+          <input type="text" placeholder="Judul" />
+
+          <label>Isi Singkat</label>
+          <textarea rows="3" placeholder="Isi berita singkat"></textarea>
+
+          <label>Gambar Berita</label>
+          <input type="file" />
+
+          <button>Tambahkan Berita</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

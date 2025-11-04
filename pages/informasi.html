@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Informasi Publik | Kelurahan Sendangan Tengah</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <style>
+      /* ===== INFORMASI PUBLIK ===== */
+      .info-section {
+        padding: 60px 10%;
+        background-color: #f8f9fa;
+        min-height: 100vh;
+      }
+
+      .info-section h2 {
+        text-align: center;
+        color: #b30000;
+        margin-bottom: 40px;
+      }
+
+      .berita-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 25px;
+      }
+
+      .card-berita {
+        background: white;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .card-berita:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+      }
+
+      .card-berita img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+      }
+
+      .card-berita .content {
+        padding: 15px;
+      }
+
+      .card-berita .content h3 {
+        color: #003399;
+        font-size: 18px;
+        margin-bottom: 10px;
+      }
+
+      .card-berita .content p {
+        color: #555;
+        font-size: 14px;
+        margin-bottom: 10px;
+      }
+
+      .card-berita .tanggal {
+        font-size: 12px;
+        color: #777;
+        margin-bottom: 10px;
+      }
+
+      .card-berita a {
+        display: inline-block;
+        text-decoration: none;
+        color: white;
+        background-color: #b30000;
+        padding: 8px 12px;
+        border-radius: 5px;
+        font-size: 13px;
+        transition: background 0.3s ease;
+      }
+
+      .card-berita a:hover {
+        background-color: #8e0000;
+      }
+
+      @media (max-width: 768px) {
+        .info-section {
+          padding: 40px 5%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="site-header">
+      <div class="header-container">
+        <div class="brand">
+          <img src="../assets/logo.png" alt="Logo Kelurahan" />
+          <div class="brand-text">
+            <h1>KELURAHAN SENDANGAN TENGAH</h1>
+            <p>Kecamatan Kawangkoan, Kabupaten Minahasa</p>
+          </div>
+        </div>
+
+        <nav class="navbar">
+          <ul>
+            <li><a href="../index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="pemerintahan.html">Pemerintahan</a></li>
+            <li>
+              <a href="informasi.html" class="active">Informasi Publik</a>
+            </li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ====== INFORMASI PUBLIK ====== -->
+    <section class="info-section">
+      <h2>Informasi Publik & Berita Kelurahan</h2>
+
+      <div class="berita-grid">
+        <!-- Berita 1 -->
+        <div class="card-berita">
+          <img src="../assets/berita1.jpg" alt="Gotong Royong" />
+          <div class="content">
+            <div class="tanggal">19 Oktober 2025</div>
+            <h3>Gotong Royong Bersama Warga</h3>
+            <p>
+              Kegiatan gotong royong dilaksanakan serentak di lingkungan
+              Kelurahan Sendangan Tengah untuk menjaga kebersihan dan keindahan
+              lingkungan.
+            </p>
+            <a href="#">Baca Selengkapnya</a>
+          </div>
+        </div>
+
+        <!-- Berita 2 -->
+        <div class="card-berita">
+          <img src="../assets/berita2.jpg" alt="Pelayanan Administrasi" />
+          <div class="content">
+            <div class="tanggal">25 Oktober 2025</div>
+            <h3>Pelayanan Administrasi Ditutup Sementara</h3>
+            <p>
+              Pelayanan administrasi kelurahan akan ditutup sementara karena
+              kegiatan internal pembinaan pegawai.
+            </p>
+            <a href="#">Baca Selengkapnya</a>
+          </div>
+        </div>
+
+        <!-- Berita 3 -->
+        <div class="card-berita">
+          <img src="../assets/berita3.jpg" alt="Sosialisasi Kebersihan" />
+          <div class="content">
+            <div class="tanggal">2 November 2025</div>
+            <h3>Sosialisasi Kebersihan dan Daur Ulang Sampah</h3>
+            <p>
+              Pemerintah kelurahan mengajak masyarakat untuk memilah sampah dan
+              menjaga lingkungan melalui program kebersihan berkelanjutan.
+            </p>
+            <a href="#">Baca Selengkapnya</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 Pemerintah Kelurahan Sendangan Tengah | Kabupaten Minahasa</p>
+    </footer>
+  </body>
+</html>

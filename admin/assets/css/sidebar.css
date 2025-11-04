@@ -1,0 +1,113 @@
+/* ==== ADMIN SIDEBAR ==== */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 100vh;
+    background-color: #212529;
+    color: white;
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+.sidebar h2 {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar ul li {
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a {
+    color: white;
+    text-decoration: none;
+    display: block;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a.active {
+    background: #495057;
+    color: #00a8ff;
+}
+
+.logout-link {
+    color: #f03e3e !important;
+    margin-top: auto;
+    padding: 10px 20px;
+}
+  
+  /* ==== BURGER MENU ==== */
+  .admin-burger {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    width: 25px;
+    height: 18px;
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+    z-index: 1100;
+  }
+  
+  .admin-burger span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background: #333;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+  
+  .admin-burger.open {
+    left: calc(250px + 10px);
+    position: fixed;
+}
+
+  /* Animasi buka */
+  .admin-burger.open span:nth-child(1) {
+    transform: rotate(45deg) translateY(7px);
+  }
+  .admin-burger.open span:nth-child(2) {
+    opacity: 0;
+  }
+  .admin-burger.open span:nth-child(3) {
+    transform: rotate(-45deg) translateY(-7px);
+  }
+  
+  /* ==== RESPONSIVE ==== */
+  @media (max-width: 992px) {
+    .sidebar {
+      transform: translateX(-100%);
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100vh;
+      width: 240px;
+      background-color: #212529 !important;
+    }
+  
+    .sidebar.open {
+      transform: translateX(0);
+    }
+  
+    .admin-burger {
+      display: flex;
+    }
+  }
+  
